@@ -1,0 +1,1 @@
+_Maintained with ❤️ by Cagri Tas · [GitHub](https://github.com/cagritas/filesinfo) · [PyPI](https://pypi.org/project/filesinfo/)_
